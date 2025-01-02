@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NielS2 Portfólio</title>
+    <!-- Adicione o caminho do seu ícone aqui -->
+    <link rel="icon" href="img/niel.ico" type="image/x-icon">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            color: #fff;
+            background: url('img/wallpaper.jpeg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        header {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            flex-wrap: wrap;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        h1 {
+            color: #00ff00;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        button {
+            background-color: #00ff00;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+
+        button:hover {
+            background-color: #00cc00;
+        }
+
+        .login-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .login-container input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #00ff00;
+            border-radius: 5px;
+            width: 150px;
+        }
+
+        .login-container input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #00ff00;
+            color: #000;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .login-container input[type="submit"]:hover {
+            background-color: #00cc00;
+        }
+
+        main {
+            margin-top: 100px; /* Espaçamento para abaixo do header */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh; /* Garante que o conteúdo ocupe pelo menos a altura total da tela */
+            flex-direction: column;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 50px; /* Ajuste a margem superior para empurrar as caixas para baixo */
+            perspective: 1000px;
+            flex-wrap: wrap;
+        }
+
+        .message-box {
+            width: 150px;
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #00ff00;
+            color: #000;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: bold;
+            overflow: hidden;
+            position: relative;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .message-box:hover {
+            transform: rotateY(180deg);
+        }
+
+        .message-box::after {
+            content: attr(data-message);
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotateY(180deg);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ff0000;
+            color: #fff;
+            opacity: 0;
+            transition: opacity 0.6s;
+            text-align: center;
+            font-size: 12px;
+            padding: 10px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            white-space: pre-wrap;
+        }
+
+        .message-box:hover::after {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>NielS2 😘</h1>
+        <nav>
+            <a href="registro/index.html">
+                <button>Registro</button>
+            </a>
+
+            <a href="https://youtube.com/@niels2_oficial" target="_blank">
+                <button>Canal no YouTube</button>
+            </a>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="message-box" data-message="Meu nome é Antoniel da Silva Alves. Tenho 22 anos e sou apaixonado por tecnologia.">Quem é NielS2</div>
+            <div class="message-box" data-message="Meu objetivo é concluir o curso de Ciências da Computação e trabalhar no desenvolvimento de jogos eletrônicos.">Meus Objetivos</div>
+            <div class="message-box" data-message="WhatsApp: 84988238416">Meios de Contato</div>
+        </div>
+    </main>
+</body>
+</html>
