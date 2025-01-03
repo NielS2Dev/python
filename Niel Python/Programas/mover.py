@@ -2,8 +2,8 @@ import os
 import shutil
 
 # Diretórios de origem e destino
-source_dir = r'C:\Users\Niel\Videos\kerolaychaves'
-destination_dir = r'C:\Users\Niel\Videos\kerolaychaves2'
+source_dir = r'C:\Users\Niel\Videos\'
+destination_dir = r'C:\Users\Niel\Videos\'
 
 # Função para mover arquivos
 def move_files(src, dst):
