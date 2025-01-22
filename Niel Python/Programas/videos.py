@@ -29,8 +29,8 @@ def copiar_videos(origem, destino, extensoes):
                 print(f"Arquivo copiado: {caminho_origem} -> {caminho_destino}")
 
 if __name__ == "__main__":
-    pasta_origem = input("E:\kerolaychaves").strip()
-    pasta_destino = input("E:\kerolaychaves2").strip()
+    pasta_origem = input("E:\Videos").strip()
+    pasta_destino = input("E:\Videos2").strip()
 
     # Extensões de vídeo que queremos copiar
     extensoes_videos = [".mp4", ".mkv", ".ts"]
