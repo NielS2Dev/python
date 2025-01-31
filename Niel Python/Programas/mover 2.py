@@ -2,8 +2,8 @@ import os
 import shutil
 
 # Diretórios de origem e destino
-source_dir = r'E:\kerolaychaves'  # Substitua pelo diretório de origem
-destination_dir = r'E:\kerolaychaves2'  # Substitua pelo diretório de destino
+source_dir = r'E:\Pastaum'  # Substitua pelo diretório de origem
+destination_dir = r'E:\Pastadois'  # Substitua pelo diretório de destino
 
 # Extensões de vídeo desejadas
 video_extensions = {'.mp4', '.mkv', '.avi', '.mov', '.wmv', '.flv'}
