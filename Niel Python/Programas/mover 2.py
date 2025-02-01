@@ -2,7 +2,7 @@ import os
 import shutil
 
 # Diretórios de origem e destino
-source_dir = r'E:\Pastaum'  # Substitua pelo diretório de origem
+source_dir = r'E:\feitos'  # Substitua pelo diretório de origem
 destination_dir = r'E:\Pastadois'  # Substitua pelo diretório de destino
 
 # Extensões de vídeo desejadas
